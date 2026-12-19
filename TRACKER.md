@@ -19,4 +19,5 @@
 
 ## Daily Log
 - [x] **Day 01 (17 Dec 2026):** Linux Mint, VS Code, SSH key, `.gitignore`, `Day01.java` (`6e08eff`), `EvenOdd.java` (`b931242`)
-- [ ] **Day 02 (18 Dec 2026):** Created `TRACKER.md` + `PosNegZero.java` (`println` & `{ }` practice)
+- [x] **Day 02 (18 Dec 2026):** Created `TRACKER.md` + `PosNegZero.java` (`println` & `{ }` practice)
+- [x] **Day 03 (19 Dec 2026):** Created `Multiplication table with For Loop`
