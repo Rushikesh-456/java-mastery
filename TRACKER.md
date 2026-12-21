@@ -20,5 +20,6 @@
 ## Daily Log
 - [x] **Day 01 (17 Dec 2026):** Linux Mint, VS Code, SSH key, `.gitignore`, `Day01.java` (`6e08eff`), `EvenOdd.java` (`b931242`)
 - [x] **Day 02 (18 Dec 2026):** Created `TRACKER.md` + `PosNegZero.java` (`println` & `{ }` practice)
-- [x] **Day 03 (19 Dec 2026):** Created `Multiplication table with For Loop`
-- [x] **Day 04 (20 Dec 2026):** Created `While Loop`
+- [x] **Day 03 (19 Dec 2026):** Created `ForLoop.java (Multiplication table with For Loop)`
+- [x] **Day 04 (20 Dec 2026):** Created `WhileLoop.java + UserCountdown.java (While Loop + Scanner input)`
+- [x] **Day 05 (21 Dec 2026):** Created `DoWhileLoop.java + MenuLoop.java (do-while + if-else menu;took hint, redo solo later)`
