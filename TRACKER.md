@@ -15,7 +15,7 @@
 
 ## Upcoming Schedule Notes
 - **20–23 Dec 2026:** Shop/festival rush — short 20–30 min blocks only (no overload)
-- **28 Dec 2026:** TE-A college resumes — adjust daily slot accordingly
+- **24 Dec 2026:** TE-A college reporting (with signed absence letter) — adjust daily slot accordingly
 
 ## Daily Log
 - [x] **Day 01 (17 Dec 2026):** Linux Mint, VS Code, SSH key, `.gitignore`, `Day01.java` (`6e08eff`), `EvenOdd.java` (`b931242`)
@@ -23,3 +23,4 @@
 - [x] **Day 03 (19 Dec 2026):** Created `ForLoop.java (Multiplication table with For Loop)`
 - [x] **Day 04 (20 Dec 2026):** Created `WhileLoop.java + UserCountdown.java (While Loop + Scanner input)`
 - [x] **Day 05 (21 Dec 2026):** Created `DoWhileLoop.java + MenuLoop.java (do-while + if-else menu;took hint, redo solo later)`
+- [x] **Day 06 (22 Dec 2026):** Created `CalculatorMenu.java (do-while + switch-Case;took hint, redo solo later)`
