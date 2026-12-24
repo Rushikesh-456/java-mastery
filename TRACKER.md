@@ -25,3 +25,4 @@
 - [x] **Day 05 (21 Dec 2026):** Created `DoWhileLoop.java + MenuLoop.java (do-while + if-else menu;took hint, redo solo later)`
 - [x] **Day 06 (22 Dec 2026):** Created `CalculatorMenu.java (do-while + switch-Case;took hint, redo solo later)`
 - [x] **Day 07 (23 Dec 2026):** Created `CalculatorV2.java (do-while + switch-Case + if-else,  4-op + div-by-zero check; solo except Scanner line, Week 1 done)`
+- [x] **Day 08 (24 Dec 2026):** Created `ArrayBasics.java (int[] array, for input, for-each sum/avg/max/min; took hint, redo solo later)`
