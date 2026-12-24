@@ -24,9 +24,9 @@ for (int j : nums) {
     if (j<min) {
         min = j;
     }
+}
     System.out.println("Max value is: " + (max));
     System.out.println("Min value is: " + (min));    
-}
     sc.close();
 }
 }
