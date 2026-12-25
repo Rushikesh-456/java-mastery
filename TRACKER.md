@@ -1,28 +1,151 @@
 # Java Backend + DevSecOps Tracker (2026–2027)
 
+ 
+
+## AI Mentor Rules (read this first)
+
+I am a 3rd year Computer Engineering student, a beginner in coding, preparing for placements.
+
+ 
+
+- Reply in simple Marathi with English technical terms.
+
+- Teach one small topic at a time, with one tiny example.
+
+- Do not write the full solution. Let me try first, then give a hint, then review my code.
+
+- After each topic, ask me 2–3 interview questions, one at a time.
+
+- Tell me clearly when my code, answer or plan is wrong. Do not just agree.
+
+- Follow the roadmap below. Do not jump ahead.
+
+- At the end of the session, give me one line for the Daily Log.
+
+ 
+
 ## Target & Rules
-- Goal: Java Backend + DevSecOps (hands-on, step-by-step)
-- Daily habit: 20–30 min focused coding, hand-type Java logic, 1 clean Git push
+
+- Main goal: a Java Backend job (placements expected from about July 2027; confirm the date with TPO)
+
+- DevSecOps: basics only for now (Git, Linux, later Docker and CI/CD)
+
+- Normal day until 15 Jan 2027 (60–75 min): 30 min Java + 20–30 min DSA + 10–15 min aptitude or CS + 1 clean Git push
+
+- Normal day from 16 Jan 2027 (2 hours): 50 min Java + 40 min DSA + 30 min aptitude or CS + 1 clean Git push
+
+- Aptitude on Mon/Wed/Fri; CS subjects (OS, CN, DBMS) on Tue/Thu/Sat
+
+- Busy day (shop rush, exams): 30 min, 1 small problem, still push
+
+- Hint rule: try alone for at least 20 minutes; if I take a hint, redo it solo on Sunday
+
+- Sunday: redo day + 15 min mock interview + weekly review
+
 - Repo: `Rushikesh-456/java-mastery` (`main` branch, SSH + noreply email)
 
-## 12-Month Simple Roadmap
-- [ ] **Months 1–2 (Dec 2026 – Feb 2027):** Core Java basics, conditions, loops, arrays, strings + daily Linux/Git comfort
-- [ ] **Months 3–4 (Mar – Apr 2027):** OOP, Collections, Exceptions + 1 small CLI project
-- [ ] **Months 5–6 (May – Jun 2027):** SQL basics, JDBC/Maven, Git branching
-- [ ] **Months 7–8 (Jul – Aug 2027):** Spring Boot (REST APIs, CRUD, JPA) + Postman
-- [ ] **Months 9–10 (Sep – Oct 2027):** Spring Security, JWT, OWASP Top 10, secrets hygiene + Docker basics
-- [ ] **Months 11–12 (Nov – Dec 2027):** GitHub Actions CI/CD, basic security scanning + 1 deployed project
+ 
 
-## Upcoming Schedule Notes
-- **20–23 Dec 2026:** Shop/festival rush — short 20–30 min blocks only (no overload)
-- **24 Dec 2026:** TE-A college reporting (with signed absence letter) — adjust daily slot accordingly
+## Roadmap
+
+- [ ] **Dec 2026 – Feb 2027:** conditions, loops, arrays, methods, strings, Linux/Git
+
+  - DSA: arrays, strings, linear and binary search, basic sorting
+
+- [ ] **Mar – Apr 2027:** OOP, Exceptions, Collections, SQL, Git branching, 1 small CLI project; start Maven + JDBC in late April
+
+  - DSA: HashMap, stack, queue, linked list
+
+- [ ] **May – Jun 2027:** Spring Boot (REST, CRUD, JPA), Postman, 1 small deployed project
+
+  - DSA: recursion, two pointers, sliding window
+
+- [ ] **Jul – Aug 2027:** add Spring Security basics + JWT login to that project, Docker and GitHub Actions basics, mock interviews; second project only if time permits
+
+  - DSA: trees, basic graphs, revision
+
+- [ ] **Sep – Dec 2027:** deeper Spring Security, OWASP Top 10, secrets hygiene, basic security scanning
+
+ 
+
+## Interview Preparation
+
+ 
+
+### Usual rounds (varies by company)
+
+1. Online test: aptitude (quant, reasoning, verbal) + coding
+
+2. Technical interview: Java, OOP, DSA, SQL/DBMS, OS, CN, your projects
+
+3. HR interview: introduction, strengths, teamwork, why this company
+
+ 
+
+### Habits
+
+- Every day: explain today's topic aloud in 1–2 minutes, in English
+
+- Every Sunday: 15 min mock interview, one question at a time
+
+- Jan 2027: write a 1-minute self-introduction and update it monthly
+
+- Jun 2027: resume ready
+
+- From Jul 2027: 2 mock interviews every week
+
+ 
+
+### Question bank (from what I have already coded)
+
+- [ ] What is the difference between JDK, JRE and JVM?
+
+- [ ] How is `while` different from `do-while`?
+
+- [ ] When would you use `for` and when `for-each`?
+
+- [ ] What happens in `switch` if you forget `break`?
+
+- [ ] What happens on division by zero with `int` and with `double`?
+
+- [ ] How do you read input with `Scanner`?
+
+- [ ] Why does array indexing start at 0?
+
+- [ ] What is `ArrayIndexOutOfBoundsException`?
+
+ 
+
+## Redo Solo List
+
+- [ ] `ArrayBasics.java` (Day 08): Sunday 27 Dec
+
+- [ ] `MenuLoop.java` (Day 05): Sunday 3 Jan
+
+- [ ] `CalculatorMenu.java` (Day 06): Sunday 10 Jan
+
+ 
 
 ## Daily Log
+
 - [x] **Day 01 (17 Dec 2026):** Linux Mint, VS Code, SSH key, `.gitignore`, `Day01.java` (`6e08eff`), `EvenOdd.java` (`b931242`)
+
 - [x] **Day 02 (18 Dec 2026):** Created `TRACKER.md` + `PosNegZero.java` (`println` & `{ }` practice)
+
 - [x] **Day 03 (19 Dec 2026):** Created `ForLoop.java (Multiplication table with For Loop)`
+
 - [x] **Day 04 (20 Dec 2026):** Created `WhileLoop.java + UserCountdown.java (While Loop + Scanner input)`
+
 - [x] **Day 05 (21 Dec 2026):** Created `DoWhileLoop.java + MenuLoop.java (do-while + if-else menu;took hint, redo solo later)`
+
 - [x] **Day 06 (22 Dec 2026):** Created `CalculatorMenu.java (do-while + switch-Case;took hint, redo solo later)`
+
 - [x] **Day 07 (23 Dec 2026):** Created `CalculatorV2.java (do-while + switch-Case + if-else,  4-op + div-by-zero check; solo except Scanner line, Week 1 done)`
+
 - [x] **Day 08 (24 Dec 2026):** Created `ArrayBasics.java (int[] array, for input, for-each sum/avg/max/min; took hint, redo solo later)`
+
+- [ ] **Day 09 (25 Dec 2026):** Reverse an array (`ReverseArray.java`)
+
+- [ ] **Day 10 (26 Dec 2026):** Find the second largest number (`SecondLargest.java`)
+
+- [ ] **Day 11 (27 Dec 2026, Sunday):** Redo `ArrayBasics.java` solo
