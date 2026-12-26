@@ -145,8 +145,8 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 
 - [x] **Day 08 (24 Dec 2026):** Created `ArrayBasics.java (int[] array, for input, for-each sum/avg/max/min; took hint, redo solo later)`
 
-- [ ] **Day 09 (25 Dec 2026):** Created `ReverseArray.java (reverse print n-1 to 0; took full code, redo solo)`
+- [x] **Day 09 (25 Dec 2026):** Created `ReverseArray.java (reverse print n-1 to 0; took full code, redo solo)`
 
-- [ ] **Day 10 (26 Dec 2026):** Find the second largest number (`SecondLargest.java`)
+- [x] **Day 10 (26 Dec 2026):** Created `SecondLargest.java` (single-pass largest + secondLargest with `Integer.MIN_VALUE`, duplicate check `&& arr[i] != largest`, no-second-largest check; built with hints)
 
 - [ ] **Day 11 (27 Dec 2026, Sunday):** Redo `ArrayBasics.java` solo
