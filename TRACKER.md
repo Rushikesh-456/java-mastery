@@ -118,14 +118,15 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 
 ## Redo Solo List
 
-- [ ] `MenuLoop.java` (Day 05): Sunday 3 Jan
+- [x] `MenuLoop.java` (Day 05): Sunday 3 Jan
 
-- [ ] `CalculatorMenu.java` (Day 06): Sunday 10 Jan
+- [x] `CalculatorMenu.java` (Day 06): Sunday 10 Jan
 
-- [ ] `ArrayBasics.java` (Day 08): Sunday 27 Dec
+- [x] `ArrayBasics.java` (Day 08): Sunday 27 Dec
 
-- [ ] `ReverseArray.java` (Day 09): Sunday 27 Dec
- 
+- [x] `ReverseArray.java` (Day 09): Sunday 27 Dec
+
+- [x] `SecondLargest.java` (Day 10): Sunday 27 Dec`
 
 ## Daily Log
 
@@ -149,4 +150,5 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 
 - [x] **Day 10 (26 Dec 2026):** Created `SecondLargest.java` (single-pass largest + secondLargest with `Integer.MIN_VALUE`, duplicate check `&& arr[i] != largest`, no-second-largest check; built with hints)
 
-- [ ] **Day 11 (27 Dec 2026, Sunday):** Redo `ArrayBasics.java` solo
+- [x] **Day 11 (27 Dec 2026, Sunday):** `day11-redo` — `ArrayBasicsredo.java` (input/print solo), `ReverseArrayRedo.java` (input solo, reverse loop bounds hint), `SecondLargestRedo.java` (boilerplate solo, `Integer.MIN_VALUE` + duplicate check + outside `if/else` print with hints; tested all-same, decreasing & negative cases); Day 08 `sum/avg/max/min` (`for-each`) redo pending
+
