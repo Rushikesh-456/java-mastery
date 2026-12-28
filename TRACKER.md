@@ -118,15 +118,18 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 
 ## Redo Solo List
 
-- [x] `MenuLoop.java` (Day 05): Sunday 3 Jan
+- [ ] `MenuLoop.java` (Day 05): Sunday 3 Jan
 
-- [x] `CalculatorMenu.java` (Day 06): Sunday 10 Jan
+- [ ] `LinearSearch.java` (Day 12): Sunday 3 Jan (took hints)
 
-- [x] `ArrayBasics.java` (Day 08): Sunday 27 Dec
+- [ ] `CalculatorMenu.java` (Day 06): Sunday 10 Jan
 
-- [x] `ReverseArray.java` (Day 09): Sunday 27 Dec
+- [ ] `ArrayBasics.java` (Day 08): Sunday 3 Jan (input/print done; sum/avg/max/min `for-each` pending)
 
-- [x] `SecondLargest.java` (Day 10): Sunday 27 Dec`
+- [x] `ReverseArray.java` (Day 09): Sunday 27 Dec (re-check bounds solo on Sunday if unsure)
+
+- [x] `SecondLargest.java` (Day 10): Sunday 27 Dec (built with hints; re-check solo if unsure)
+
 
 ## Daily Log
 
@@ -151,4 +154,6 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 - [x] **Day 10 (26 Dec 2026):** Created `SecondLargest.java` (single-pass largest + secondLargest with `Integer.MIN_VALUE`, duplicate check `&& arr[i] != largest`, no-second-largest check; built with hints)
 
 - [x] **Day 11 (27 Dec 2026, Sunday):** `day11-redo` — `ArrayBasicsredo.java` (input/print solo), `ReverseArrayRedo.java` (input solo, reverse loop bounds hint), `SecondLargestRedo.java` (boilerplate solo, `Integer.MIN_VALUE` + duplicate check + outside `if/else` print with hints; tested all-same, decreasing & negative cases); Day 08 `sum/avg/max/min` (`for-each`) redo pending
+
+- [x] **Day 12 (28 Dec 2026, Monday):** `day12/LinearSearch.java` — boilerplate, array input/print & `target` input solo; `int index = -1` concept, `i < arr.length` fix (removed `-1` bug), `break;` & single outside print with hints (tested Not Found, 3 duplicates & last element)
 
