@@ -114,6 +114,9 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 
 - [ ] What is `ArrayIndexOutOfBoundsException`?
 
+- [ ] In `CountOccurrences`, why is time complexity always `O(n)` even when target is at index `0`?
+
+- [ ] What is the difference between a Database, a DBMS, and SQL? (Give examples)
  
 
 ## Redo Solo List
@@ -129,6 +132,8 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 - [x] `ReverseArray.java` (Day 09): Sunday 27 Dec (re-check bounds solo on Sunday if unsure)
 
 - [x] `SecondLargest.java` (Day 10): Sunday 27 Dec (built with hints; re-check solo if unsure)
+
+- [ ] `CountOccurrences.java` (Day 13): Sunday 3 Jan (review fixes: `count = count + 1`, clean print)
 
 
 ## Daily Log
@@ -156,4 +161,6 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 - [x] **Day 11 (27 Dec 2026, Sunday):** `day11-redo` — `ArrayBasicsredo.java` (input/print solo), `ReverseArrayRedo.java` (input solo, reverse loop bounds hint), `SecondLargestRedo.java` (boilerplate solo, `Integer.MIN_VALUE` + duplicate check + outside `if/else` print with hints; tested all-same, decreasing & negative cases); Day 08 `sum/avg/max/min` (`for-each`) redo pending
 
 - [x] **Day 12 (28 Dec 2026, Monday):** `day12/LinearSearch.java` — boilerplate, array input/print & `target` input solo; `int index = -1` concept, `i < arr.length` fix (removed `-1` bug), `break;` & single outside print with hints (tested Not Found, 3 duplicates & last element)
+
+- [x] **Day 13 (29 Dec 2026, Tuesday):** `day13/CountOccurrences.java` — boilerplate, `i < arr.length` loops & no-`break` logic solo; fixed `count+=count`, `arr` print & `"Count:0"` bugs on review (tested multiple, Not Found & single last-index); `O(n)` always; CS (DBMS): Database vs DBMS vs SQL
 
