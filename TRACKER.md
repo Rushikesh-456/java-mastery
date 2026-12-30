@@ -117,6 +117,14 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 - [ ] In `CountOccurrences`, why is time complexity always `O(n)` even when target is at index `0`?
 
 - [ ] What is the difference between a Database, a DBMS, and SQL? (Give examples)
+
+- [ ] In `LinearSearch`, why do we initialize `index = -1` instead of `0`?
+
+- [ ] What are the best-case and worst-case time complexities of `LinearSearch`?
+
+- [ ] Why do we use `i < arr.length - 1` when comparing `arr[i]` and `arr[i + 1]`, and which exception occurs if we use `i < arr.length`?
+
+- [ ] In `CheckSorted`, why do we use `break;`, and what are its best-case and worst-case time complexities?
  
 
 ## Redo Solo List
@@ -135,6 +143,7 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 
 - [ ] `CountOccurrences.java` (Day 13): Sunday 3 Jan (review fixes: `count = count + 1`, clean print)
 
+- [ ] `CheckSorted.java` (Day 14): Sunday 3 Jan (took check-loop code after 3 tries)
 
 ## Daily Log
 
@@ -163,4 +172,6 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 - [x] **Day 12 (28 Dec 2026, Monday):** `day12/LinearSearch.java` — boilerplate, array input/print & `target` input solo; `int index = -1` concept, `i < arr.length` fix (removed `-1` bug), `break;` & single outside print with hints (tested Not Found, 3 duplicates & last element)
 
 - [x] **Day 13 (29 Dec 2026, Tuesday):** `day13/CountOccurrences.java` — boilerplate, `i < arr.length` loops & no-`break` logic solo; fixed `count+=count`, `arr` print & `"Count:0"` bugs on review (tested multiple, Not Found & single last-index); `O(n)` always; CS (DBMS): Database vs DBMS vs SQL
+
+- [x] **Day 14 (30 Dec 2026, Wednesday):** `day14/CheckSorted.java` — boilerplate, input/print & `isSorted` setup solo; fixed check loop (`i < arr.length - 1`, `break;`) & outside print with hint after 3 tries (tested duplicates sorted, mid-unsorted & last-pair unsorted); Aptitude #1: 15% discount mental math (`34000`); added Day 12 & Day 14 questions to Question bank
 
