@@ -126,6 +126,11 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 
 - [ ] In `CheckSorted`, why do we use `break;`, and what are its best-case and worst-case time complexities?
  
+- [ ] Why does `BinarySearch` require a sorted array, and what goes wrong on an unsorted array?
+
+- [ ] What are the best-case and worst-case time complexities of `BinarySearch`?
+
+- [ ] What is a Primary Key in a Relational DBMS, and what are its two rules?
 
 ## Redo Solo List
 
@@ -144,6 +149,8 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 - [ ] `CountOccurrences.java` (Day 13): Sunday 3 Jan (review fixes: `count = count + 1`, clean print)
 
 - [ ] `CheckSorted.java` (Day 14): Sunday 3 Jan (took check-loop code after 3 tries)
+
+- [ ] `BinarySearch.java` (Day 15): Sunday 3 Jan (took steps; fixed `/ 2` and `while` closing brace)
 
 ## Daily Log
 
@@ -174,4 +181,6 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 - [x] **Day 13 (29 Dec 2026, Tuesday):** `day13/CountOccurrences.java` — boilerplate, `i < arr.length` loops & no-`break` logic solo; fixed `count+=count`, `arr` print & `"Count:0"` bugs on review (tested multiple, Not Found & single last-index); `O(n)` always; CS (DBMS): Database vs DBMS vs SQL
 
 - [x] **Day 14 (30 Dec 2026, Wednesday):** `day14/CheckSorted.java` — boilerplate, input/print & `isSorted` setup solo; fixed check loop (`i < arr.length - 1`, `break;`) & outside print with hint after 3 tries (tested duplicates sorted, mid-unsorted & last-pair unsorted); Aptitude #1: 15% discount mental math (`34000`); added Day 12 & Day 14 questions to Question bank
+
+- [x] **Day 15 (31 Dec 2026, Thursday):** `day15/BinarySearch.java` — boilerplate/input solo, search logic from steps; fixed missing `/ 2` and moved `if/else` print outside `while` loop (tested `40`, `50`, `99`); `O(1)` best / `O(log n)` worst, sorted prerequisite; CS (DBMS): Table, Row, Column & Primary Key (Unique, NOT NULL)
 
