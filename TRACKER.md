@@ -132,6 +132,8 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 
 - [ ] What is a Primary Key in a Relational DBMS, and what are its two rules?
 
+- [ ] In `CheckAndSearch`, why do we wrap the entire `BinarySearch` block inside `if (isSorted)`?
+
 ## Redo Solo List
 
 - [ ] `MenuLoop.java` (Day 05): Sunday 3 Jan
@@ -151,6 +153,8 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 - [ ] `CheckSorted.java` (Day 14): Sunday 3 Jan (took check-loop code after 3 tries)
 
 - [ ] `BinarySearch.java` (Day 15): Sunday 3 Jan (took steps; fixed `/ 2` and `while` closing brace)
+
+- [ ] `CheckAndSearch.java` (Day 16): Sunday 10 Jan (reused Day 14/15; fixed `if (isSorted)` wrapper & `i < arr.length - 1`)
 
 ## Daily Log
 
@@ -183,4 +187,6 @@ I am a 3rd year Computer Engineering student, a beginner in coding, preparing fo
 - [x] **Day 14 (30 Dec 2026, Wednesday):** `day14/CheckSorted.java` — boilerplate, input/print & `isSorted` setup solo; fixed check loop (`i < arr.length - 1`, `break;`) & outside print with hint after 3 tries (tested duplicates sorted, mid-unsorted & last-pair unsorted); Aptitude #1: 15% discount mental math (`34000`); added Day 12 & Day 14 questions to Question bank
 
 - [x] **Day 15 (31 Dec 2026, Thursday):** `day15/BinarySearch.java` — boilerplate/input solo, search logic from steps; fixed missing `/ 2` and moved `if/else` print outside `while` loop (tested `40`, `50`, `99`); `O(1)` best / `O(log n)` worst, sorted prerequisite; CS (DBMS): Table, Row, Column & Primary Key (Unique, NOT NULL)
+
+- [x] **Day 16 (1 Jan 2027, Friday):** `day16/CheckAndSearch.java` — combined Day 14 `CheckSorted` + Day 15 `BinarySearch` (boilerplate solo, reused search logic; fixed `if (isSorted)` wrapper & `i < arr.length - 1`; tested unsorted, sorted not-found & sorted last-index); Aptitude #2: reverse percentage mental math (`2000`)
 
